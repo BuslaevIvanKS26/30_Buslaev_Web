@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаба 4: Убийца Крапивы</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="marquee-container">
+            <p>🔥 СКИДКИ ДО 97% ТОЛЬКО СЕГОДНЯ 🔥 КУПИ ДВЕ ПАЛКИ ПО ЦЕНЕ ТРЕХ 🔥 АКЦИЯ ЗАКОНЧИТСЯ ЧЕРЕЗ 5 МИНУТ 🔥</p>
+        </div>
+        <h1>🌿 УБИЙЦА КРАПИВЫ W456UO🌿</h1>
+        <p class="slogan">РУБИ КРАПИВУ КАК БОГ!</p>
+        <p class="sub-slogan">ОТОМСТИ ЗА СЕБЯ И ЗА ДРУНА</p>
+        <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">🌙 Тёмная тема</button>
+    </header>
+    <main class="container">
+        <div class="hero-image">
+            <img src="images/palka2.png" alt="НАША СУПЕР-ПАЛКА(художественный вид)">
+        </div>
+
+        <section class="reasons">
+            <h2>🏆 ТОП-5 ПРИЧИН КУПИТЬ!</h2>
+            <div class="reasons-grid">
+                <div class="reason"><span class="number">1</span><p>Гроза всех сорняков - крапива больше не потревожит вас!</p></div>
+                <div class="reason"><span class="number">2</span><p>Аэродинамическая конструкция — быстрая, как Макс Ферстапенн!</p></div>
+                <div class="reason"><span class="number">3</span><p>Не требует розетки — ОНА ВЕЧНА</p></div>
+                <div class="reason"><span class="number">4</span><p>Многофункциональность — тыкай куда и в кого хочешь!</p></div>
+                <div class="reason"><span class="number">5</span><p>Индивидуальность — подберем идеально под вашу руку!</p></div>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="ad-block ad-1">
+                <img src="images/kurort.png" alt="Остров Эпштейна" class="ad-image">
+                <h3>🏝️ ГОРЯЩИЙ ТУР!</h3>
+                <p>Остров Эпштейна — всё включено! Массаж, фотоссесии и встреча со знаменитостями входят в путевку!</p>
+                <p class="ad-warning">⚠️ СТРОГО ДО 18 ЛЕТ!</p>
+            </div>
+            <div class="ad-block ad-2">
+                <img src="images/mell.png" alt="Mellstroy Game" class="ad-image">
+                <h3>MELLSTROY_GAME</h3>
+                <p>Друны, новая игрушка казик. Крути сливы, яблоки и забирай 5000$ себе на балик</p>
+                <p class="ad-view">ам ам ам ам</p>
+            </div>
+        </aside>
+
+        <section class="reviews">
+            <h2>💬 ОТЗЫВЫ КЛИЕНТОВ</h2>
+            
+            <form id="review-form" class="review-form">
+                <h3>Оставить отзыв</h3>
+                <div class="form-group">
+                    <label for="review-name">Ваше имя:</label>
+                    <input type="text" id="review-name" placeholder="Иван Иванов" required minlength="2">
+                </div>
+                <div class="form-group">
+                    <label for="review-text">Ваш отзыв:</label>
+                    <textarea id="review-text" placeholder="Напишите, как палка изменила вашу жизнь..." required minlength="5"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="review-image">Ссылка на фото (необязательно):</label>
+                    <input type="url" id="review-image" placeholder="https://...">
+                </div>
+                <button type="submit" class="submit-btn">Отправить отзыв</button>
+                <p id="form-error" class="error-message"></p>
+            </form>
+
+            <div id="reviews-container" class="reviews-flex">
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>⏰ ГОТОВ К НОВОЙ ЖИЗНИ?</h2>
+            <button class="buy-button">🛒 КУПИТЬ И СТАТЬ ЛУЧШЕ</button>
+            <div class="price-block">
+                <span class="old-price">3680 ₽</span>
+                <span class="new-price">1799 ₽</span>
+            </div>
+            <p class="stock-warning">🔥 ОСТАЛАСЬ ВСЕГО 1 ПАЛКА! 🔥</p>
+        </section>
+
+        <section class="features">
+            <h2> ПОЧЕМУ МЫ?</h2>
+            <div class="features-grid">
+                <div class="feature"><span class="feature-icon">🎯</span><h3>Точность</h3><p>Каждый удар — искусство</p></div>
+                <div class="feature"><span class="feature-icon">🚀</span><h3>Скорость</h3><p>Быстрее мысли</p></div>
+                <div class="feature"><span class="feature-icon">💎</span><h3>Качество</h3><p>Дерево из леса твоей бабушки</p></div>
+                <div class="feature"><span class="feature-icon">🌍</span><h3>Экология</h3><p>Не вредит озону, только вальбересу</p></div>
+            </div>
+        </section>
+
+        <a href="#" class="back-to-top">⬆️</a>
+        <div class="popup-ad">
+            <h3>ТЫ ЕЩЁ ЗДЕСЬ?</h3>
+            <p>ПОКУПАЙ ПАЛКУ!</p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Убийца Крапивы W456UO. Все права защищены.</p>
+        <p class="disclaimer">*Палка может отличаться от той, что на фотографии. Крапива устойчива к любым палкам.</p>
+    </footer>
+
+    <script src="js/cookie.js"></script> 
+    <script src="js/script.js"></script>
+</body>
+</html>
