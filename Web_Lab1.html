@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа 1</title>
+    <style>
+   * {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 30px;
+}
+
+h1, h2 {
+  color: #2c3e50;
+  margin: 10px 0;
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 28px; }
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 0;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #2980b9;
+}
+
+section {
+  background: white;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+section p {
+  color: #555;
+  line-height: 1.8;
+}
+
+img {
+  border-radius: 4px;
+  max-width: 100%;
+  height: auto;
+  margin: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+th {
+  background: #3498db;
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+}
+
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+caption {
+  font-size: 20px;
+  padding: 15px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  border-top: 1px solid #ddd;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+
+.sp { color: #f20c26; font-weight: 500; }
+#as { color: #716fa5; font-weight: 500; }
+#dl { color: #141fb9; font-weight: 500; }
+#pn { color: #a81be9; font-weight: 500; }
+
+  </style>
+
+
+
+</head>
+    
+<body>
+    <header>
+        <h1> Лабораторная работа № 1</h1>
+        <nav>
+      <ul>
+        <li><a href="#an">Анекдоты</a></li>
+        <li><a href="#kn">Контент</a></li>
+        <li><a href="#ft">Матчи</a></li>
+      </ul>
+    </nav>
+    </header>
+     <main>
+
+    <article class="anekdot" id = "an">
+      <h2>
+        АНЕКДОТЫ
+      </h2>
+        <section>
+
+            <p>
+                Заходит африканец с попугаем в бар <br>
+                Бармен: Где купил? <br> 
+                Попугай: На рынке 
+            </p>
+            <img src="ff1.jpg" alt="Африканец в баре" width="400px" height="300px">
+        </section>
+        <section>
+
+            <p>
+             Отец с сыном едят арбуз <br>
+             Отец сыну <br>
+             - Не глотай косточки, живот как арбуз вырастет. <br>
+             На следующий день мальчик подходит к беременной женщине и говорит<br>
+             - наглоталась?    
+            </p>
+            <img src="ff2.jpg" alt="Там мем на эту ситуацию" width="400px" height="300px">
+        </section>
+        <section>
+
+            <p>
+                Заходит слепой в реку, начинает видеть. Заходит безрукий в реку , появляются руки. Заезжает безногий на коляске в реку и тонет.
+            </p>
+            <img src="ff3.jpg" alt="Тут этот прикол от лица ИИ" width="400px" height="300px">
+        </section>
+
+    </article>
+     <article class="content" id = "kn">
+      <h2>Контент</h2>
+        <section>
+          <h3>Описание</h3>
+          <p>Совсем недавно я посмотрел фильм Гренландия. Данный фильм повествует нам о поисках спасения семьи главного героя в преддверии падения на Землю гигантского обломка кометы.</p>
+          <img src="ff4.jpg" alt="Гренландия" width="400px" height="300px">
+          <h3>Рецензия</h3>
+          <p>Во время просмотра этого фильма я не мог оторваться ни на секунду,сюжет очень захватывает и держит зрителя постоянно в напряжении. Было интересно посмотреть на идею того, что будет с населением земли , если бы сказали что осталось жить менее 2 суток. Актеры шикарно передали те чувства и эмоции, которые бы испытали люди , если бы это все было бы в настоящем мире. Данный фильм оставил у меня лишь положительные эмоции.</p>
+          <h3>Цитаты</h3>
+          <ol>
+            <li>
+              <cite>Мой друг Тедди говорит, что в момент смерти перед глазами мелькает вся жизнь. Я думаю, было бы лучше, если бы это происходило, пока живёшь. Тогда можно было бы увидеть все хорошие моменты и быть счастливым.</cite>
+            </li>
+            <li>
+              <cite>- Подожди, а где взрыв? <br>
+                  - Это кусок камня. Камни не взрываются. <br>
+                  - Скажи это динозаврам.
+                  
+                </cite>
+            </li>
+            <li>
+              <cite>Иногда нужно просто смириться с этим. Пробивайся, верно? Даже когда тебе очень страшно!</cite>
+            </li>
+          </ol>
+        </section>
+    </article>
+    <article class="football" id = "ft">
+      <h2>МАТЧИ</h2>
+        <h3>По регламенту РПЛ, в период с 8 декабря 2025 года до 27 февраля 2026 года футбольные матча чемпионата России не проводятся. Ниже представлены товарищеские матчи </h3>
+      <section class="footb">
+      <table>
+
+        <caption>Расписание матчей Спартака </caption>
+        <thead>
+          <tr>
+            <th>Команда 1</th>
+            <th>Команда 2</th>
+            <th>Счет</th>
+            <th>Дата/время</th>
+            </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="sp">Спартак </td>
+            <td id ="as">Астана </td>
+            <td>1:1</td>
+            <td>10.02 16:00</td>
+          </tr>
+
+          <tr>
+            <td class="sp">Спартак</td>
+            <td id="dl">Далянь</td>
+            <td>1:0</td>
+            <td>07.02 16:00</td>
+          </tr>
+
+          <tr>
+            <td class="sp">Спартак</td>
+            <td id="pn">Пюник</td>
+            <td>2:0</td>
+            <td>03.02 16:30</td>
+          </tr>
+        </tbody>
+      </table>
+      </section>
+      <p id="spartak">Смотреть больше на <a href="https://spartak.com/" target="_blank">официальном сайте</a></p>
+    </article>
+  <footer>
+    <p >Работу выполнил Буслаев Иван КС-26</p>
+  </footer>
+  </main>
+</body>
+</html>

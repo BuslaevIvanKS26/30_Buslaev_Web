@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа №6 - Работа с API</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">API Demo</div>
+        <ul class="nav-menu">
+          <li>
+            <a href="#" class="nav-link active" data-section="products"
+              >Товары</a
+            >
+          </li>
+          <li>
+            <a href="#" class="nav-link" data-section="catfacts">Котофакты</a>
+          </li>
+          <li><a href="#" class="nav-link" data-section="bored">Советы</a></li>
+        </ul>
+        <button onclick="toggleTheme()" class="theme-btn" id="themeBtn">
+          Dark Mode
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="products" class="section active">
+        <h1>Товары (DummyJSON API)</h1>
+        <p class="section-desc">
+          Демонстрация всех HTTP методов: GET, POST, PUT, DELETE
+        </p>
+
+        <div class="controls">
+          <button onclick="getProducts()" class="btn btn-primary">
+            GET - Все товары
+          </button>
+          <button onclick="getProductById()" class="btn btn-secondary">
+            GET - Товар по ID
+          </button>
+          <button onclick="createProduct()" class="btn btn-success">
+            POST - Создать товар
+          </button>
+          <button onclick="updateProduct()" class="btn btn-warning">
+            PUT - Обновить товар
+          </button>
+          <button onclick="deleteProduct()" class="btn btn-danger">
+            DELETE - Удалить товар
+          </button>
+          <button onclick="showFavorites()" class="btn btn-info">
+            Избранное
+          </button>
+        </div>
+
+        <div class="input-group">
+          <input
+            type="number"
+            id="productId"
+            placeholder="ID товара (1-100)"
+            min="1"
+            max="100"
+          />
+          <input type="text" id="productTitle" placeholder="Название товара" />
+          <input type="number" id="productPrice" placeholder="Цена" />
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Поиск товаров..."
+            oninput="searchProducts()"
+          />
+        </div>
+
+        <div id="productsLoading" class="loading hidden">
+          <div class="spinner"></div>
+          <p>Загрузка данных...</p>
+        </div>
+
+        <div id="productsResult" class="result"></div>
+      </section>
+
+      <section id="catfacts" class="section">
+        <h1>Интересные факты о кошках</h1>
+        <p class="section-desc">
+          Получайте случайные факты о кошках (Cat Facts API)
+        </p>
+
+        <div class="controls">
+          <button onclick="getCatFact()" class="btn btn-primary">
+            Новый факт
+          </button>
+          <button onclick="getMultipleCatFacts()" class="btn btn-secondary">
+            5 фактов
+          </button>
+        </div>
+
+        <div id="catfactsLoading" class="loading hidden">
+          <div class="spinner"></div>
+          <p>Поиск фактов...</p>
+        </div>
+
+        <div id="catfactsResult" class="result"></div>
+      </section>
+
+      <section id="bored" class="section">
+        <h1>Советы и шутки</h1>
+        <p class="section-desc">
+          Получите полезный совет или шутку для настроения
+        </p>
+
+        <div class="controls">
+          <button onclick="getAdvice()" class="btn btn-primary">
+            Получить совет
+          </button>
+          <button onclick="getJoke()" class="btn btn-secondary">
+            Получить шутку
+          </button>
+        </div>
+
+        <div id="boredLoading" class="loading hidden">
+          <div class="spinner"></div>
+          <p>Загрузка...</p>
+        </div>
+
+        <div id="boredResult" class="result"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Лабораторная работа №6 | Работа с API | 2026</p>
+      <p>API: DummyJSON, Cat Facts, Advice Slip, Official Joke</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
